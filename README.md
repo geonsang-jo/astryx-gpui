@@ -70,6 +70,9 @@ cargo run --locked --example gallery -- --dark --snapshot artifacts/gallery-dark
 cargo run --locked --example gallery -- --focus-primary --snapshot artifacts/gallery-focus.png
 ```
 
+The gallery creates missing output directories. Use `--focus-primary` with
+`--snapshot` to capture the primary button’s focus state.
+
 The capture path uses the public GPUI test renderer and the platform text system. It does not render HTML or substitute a screenshot mockup.
 
 ## Use in a GPUI host
